@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Raleway';
+    background: #1c1c1c;
+    color: #eaeaea;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    width: 100%;
+    text-align: center;
+    padding: 40px 0 20px 0;
+}
+
+header h1 {
+    font-weight: 300;
+    letter-spacing: 4px;
+    font-size: 32px;
+    margin-top: 20px;
+}
+
+section {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input, select {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 12px;
+    color: #6d6d6d;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+input::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+input:focus, select:focus {
+    border-color: #ffffff;
+}
+
+button {
+    background: transparent;
+    border: 1px solid #ffffff;
+    padding: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #ffffff;
+    color: #1c1c1c;
+}
+
+section div {
+    margin-top: 40px;
+    font-size: 20px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
